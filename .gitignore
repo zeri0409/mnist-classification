@@ -1,0 +1,27 @@
+# Dataset and checkpoints
+codes/dataset/
+codes/saved_models/
+codes/best_models/
+
+# Python cache
+__pycache__/
+codes/__pycache__/
+codes/mynn/__pycache__/
+*.pyc
+
+# Large generated experiment figures
+codes/figs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# LaTeX temporary files
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.synctex.gz
+
+# OS/editor
+.DS_Store
+Thumbs.db
